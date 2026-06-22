@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+🔭 I'm currently working on<br><br>SkillPilot AI – an AI-powered Career Assistant that helps students analyze resumes, track DSA progress, generate personalized career roadmaps, and prepare for placements using Flutter, Firebase, and Generative AI.<br><br>👯 I'm looking to collaborate on<br><br>AI-powered applications, Flutter projects, Full Stack Web Development, Student-focused platforms, and Hackathon projects.<br><br>🤝 I'm looking for help with<br><br>Flutter architecture, scalable backend systems, system design, and building production-ready AI applications.<br><br>🌱 I'm currently learning<br><br>Flutter, Firebase, Data Structures & Algorithms, System Design, Generative AI, and modern full-stack development practices.<br><br>💬 Ask me about<br><br>C, Python, Java, DSA, Full Stack Development, MongoDB, React, Node.js, Flutter, Firebase, AI tools, and project development.<br><br>⚡ Fun fact<br><br>I enjoy turning ideas into working products quickly and have built projects ranging from student platforms and temple management systems to restaurant management systems and AI-powered applications.<br><br>About Me<br><br>I am a B.Tech Data Science student passionate about building real-world software products. My interests include Artificial Intelligence, Full Stack Development, Mobile Applications, and Problem Solving.<br><br>Some of my major projects include:<br><br>• Sai Ram Restaurant Management System – A complete platform featuring customer ordering, reservations, admin dashboard, kitchen management, driver delivery portal, and online order tracking.<br><br>• StudentHub – A centralized student activity platform for managing certificates, events, learning activities, and student records through a modern dashboard.<br><br>• DarshanEase – A smart temple visit assistant that helps users with crowd management, bookings, navigation, and temple-related services.<br><br>• Flask Web Game – An interactive browser-based game built using Python Flask, showcasing backend integration and web deployment.<br><br>• Smart Student Movement & Crowd Analysis – A data-driven solution for analyzing student movement patterns and optimizing campus resource utilization.<br><br>Currently, I am focused on strengthening my DSA skills, exploring Flutter development, and building AI-powered applications that solve practical problems.<br><br>Career Goal<br><br>To become a software engineer capable of building scalable products that combine AI, data, and modern application development to solve real-world challenges.
 
-<!--
-**podduturinani1-ship-it/podduturinani1-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=podduturinani1-ship-it&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=podduturinani1-ship-it&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=podduturinani1-ship-it&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=podduturinani1-ship-it&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+---
+[![](https://komarev.com/ghpvc/?username=podduturinani1-ship-it&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
